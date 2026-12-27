@@ -1,7 +1,8 @@
 title: Stephen Ajulu
 baseURL: https://stephenajulu8.netlify.app
 
-paginate: 6
+pagination:
+  pagerSize: 6
 markup:
   goldmark:
     renderer:
